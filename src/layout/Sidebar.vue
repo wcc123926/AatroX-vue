@@ -84,6 +84,16 @@ let handleWindowResize = () => {
                                 <p>Profile</p>
                             </div>
                         </router-link>
+                        <router-link
+                            to="/content/list"
+                            tag="li"
+                            class="nav-item"
+                        >
+                            <div class="nav-item-hold">
+                                <i class="i-File-Word text-3xl"></i>
+                                <p>内容管理</p>
+                            </div>
+                        </router-link>
                         <router-link to="/signIn" tag="li" class="nav-item">
                             <div class="nav-item-hold">
                                 <i class="i-Checked-User text-3xl"></i>

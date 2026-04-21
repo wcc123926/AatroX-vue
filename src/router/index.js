@@ -63,6 +63,22 @@ const routes = [
                     },
                 ],
             },
+            {
+                path: '/content',
+                name: 'content',
+                component: () => import('../views/content/index.vue'),
+                meta: {
+                    title: '内容管理',
+                },
+                children: [
+                    {
+                        path: 'list',
+                        name: 'ContentList',
+                        component: () =>
+                            import('../views/content/ContentManagement.vue'),
+                    },
+                ],
+            },
         ],
     },
 
